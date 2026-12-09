@@ -1,20 +1,20 @@
 {
-  "name": "conformer",
-  "package": "conformer",
-  "version": "1.0.0",
-  "title": "مكتبة conformer — مكتبة conformer للغة APL للغة APL",
-  "description": "مكتبة conformer للغة APL. كلمات عربية للغة APL تلف حزمة conformer.",
-  "entry": "conformer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "conformer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "conformer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-conformer"
+ "name": "conformer",
+ "package": "conformer",
+ "version": "1.0.0",
+ "title": "مكتبة conformer للغة APL",
+ "description": "مكتبة conformer للغة APL. كلمات عربية للغة APL تلف حزمة conformer.",
+ "entry": "conformer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "conformer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "conformer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-conformer"
 }
