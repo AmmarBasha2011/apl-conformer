@@ -3,7 +3,7 @@
  "package": "conformer",
  "version": "1.0.0",
  "title": "مكتبة conformer للغة APL",
- "description": "مكتبة conformer للغة APL. كلمات عربية للغة APL تلف حزمة conformer.",
+ "description": "وحدة الالتفاف من معمارية Conformer بأسماء عربية: بوابة GLU والانتباه وتمريرهما.",
  "entry": "conformer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
