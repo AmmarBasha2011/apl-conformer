@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة conformer للغة APL
 
 مكتبة conformer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `conformer`.
